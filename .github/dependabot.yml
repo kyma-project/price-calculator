@@ -9,6 +9,19 @@ updates:
     directories: ['/', '/tests'] # Location of package manifests
     schedule:
       interval: 'weekly'
+    groups:
+      ui5:
+        patterns:
+          - '@ui5/*'
+      react:
+        patterns:
+          - 'react'
+          - 'react-dom'
+          - '@types/react'
+          - '@types/react-dom'
+    ignore:
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:

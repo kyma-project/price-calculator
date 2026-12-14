@@ -4,6 +4,8 @@ on:
   pull_request:
     types: [opened, edited, synchronize, reopened, ready_for_review]
 
+permissions: {}
+
 jobs:
   check-unchecked-tasks:
     runs-on: ubuntu-latest

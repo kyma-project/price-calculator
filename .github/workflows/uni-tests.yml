@@ -1,5 +1,7 @@
 name: Unit tests
 on: pull_request
+permissions:
+  contents: read
 jobs:
   run-unit-tests:
     name: Unit tests
